@@ -1,0 +1,21 @@
+{
+  "version": "0.0.1",
+  "rc": 1,
+  "branch": "rc/0.0.1-rc.1",
+  "baseMaster": "628d517b655ff6dbfe263bb235104e16729c3200",
+  "baseTag": "v0.0.0",
+  "tasks": [
+    7
+  ],
+  "taskRepository": "ControleOnline/react-native-infinitepay-payment",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/react-native-infinitepay-payment": "d80854be7896fc96cd16923f594666bab742b269"
+  },
+  "sources": {
+    "task-7": "b4fe9afd83dc144813f64b4a835b6c11c880c8fa"
+  },
+  "validation": {
+    "rc1": "Pacote agents-brain-community#574 em lote (Kim 24/12): so a renomeacao agents-mcp -> agents-brain-community, sem mudanca de codigo."
+  }
+}
